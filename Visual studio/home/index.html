@@ -10,6 +10,12 @@
     <link rel="stylesheet" href="home.css">
     <script type="module" src="../Navbar/navbarComponent.js"></script>
 
+    <script>
+        // Impede acesso se não estiver logado
+        if (localStorage.getItem("logado") !== "true") {
+            window.location.href = "../Login/Login.html";
+        }
+    </script>
 </head>
 
 <body>

@@ -1,53 +1,63 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <title>Tela de Cadastro</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="Form.css" />
-  <link rel="stylesheet" href="../Navbar/navbar.css">
-  <script type="module" src="../Navbar/navbarComponent.js"></script>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tela de Cadastro</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Form.css" />
+    <link rel="stylesheet" href="../Navbar/navbar.css" />
+    <script type="module" src="../Navbar/navbarComponent.js"></script>
+  </head>
+  <body>
+    <app-navbar></app-navbar>
+    <div class="card">
+      <h1>Cadastrar</h1>
 
-</head>
-<body>
-  <app-navbar></app-navbar>
-  <div class="card">
-    <h1>Cadastrar</h1>
-
-    <form>
-      <!-- Nome -->
-      <div class="input-group">
-        <label>Nome</label>
-        <div class="input-wrapper">
-          <span class="icon">👤</span>
-          <input type="text" placeholder="Digite seu nome">
-        </div>
-      </div>
-
-      <!-- Email -->
-      <div class="input-group">
-        <label>Email</label>
-        <div class="input-wrapper">
-          <span class="icon">✉️</span>
-          <input type="email" placeholder="email@exemplo.com">
-        </div>
-      </div>
-
-      <!-- Senha -->
+      <form action="Cadastrar.php" method="POST">
         <div class="input-group">
-        <label>Senha</label>
-        <div class="input-wrapper">
+          <label>Nome</label>
+          <div class="input-wrapper">
+            <span class="icon">👤</span>
+            <input
+              type="text"
+              name="nome"
+              placeholder="Digite seu nome"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label>Email</label>
+          <div class="input-wrapper">
+            <span class="icon">✉️</span>
+            <input
+              type="email"
+              name="email"
+              placeholder="email@exemplo.com"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label>Senha</label>
+          <div class="input-wrapper">
             <span class="icon">🔒</span>
-            <input type="password" placeholder="••••••••">
+            <input
+              type="password"
+              name="senha"
+              placeholder="••••••••"
+              required
+            />
+          </div>
         </div>
-        <div class="password-strength">
-            <div class="fill"></div>
-        </div>
-      </div>
 
-      <button type="submit" class="btn-submit">Cadastrar</button>
-    </form>
-  </div>
-
-</body>
+        <button type="submit" class="btn-submit">Cadastrar</button>
+      </form>
+    </div>
+  </body>
 </html>
