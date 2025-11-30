@@ -1,0 +1,110 @@
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #1b85db, #0d074b);
+    }
+
+    .card {
+        background: #ffffff;
+        width: 360px;
+        padding: 32px 28px 28px;
+        border-radius: 18px;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    .card h1 {
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 24px;
+        color: #333;
+    }
+
+    .input-group {
+        margin-bottom: 16px;
+    }
+
+    .input-group label {
+        display: block;
+        font-size: 13px;
+        color: #666;
+        margin-bottom: 4px;
+    }
+
+    .input-wrapper {
+        position: relative;
+    }
+
+    .input-wrapper span.icon {
+        position: absolute;
+        left: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 15px;
+        opacity: 0.7;
+    }
+
+    .input-wrapper input {
+        width: 100%;
+        padding: 10px 14px 10px 38px;
+        border-radius: 999px;
+        border: 1px solid #e4e4e4;
+        font-size: 14px;
+        outline: none;
+        color: #333;
+        transition: border 0.2s, box-shadow 0.2s;
+        background-color: #fafafa;
+    }
+
+    .input-wrapper input:focus {
+        border-color: #c259ff;
+        box-shadow: 0 0 0 2px rgba(255, 123, 89, 0.2);
+        background-color: #ffffff;
+    }
+
+    .password-strength {
+        margin-top: 6px;
+        height: 6px;
+        border-radius: 999px;
+        background: #eaeaea;
+        overflow: hidden;
+    }
+
+    .password-strength .fill {
+        width: 65%; 
+        height: 100%;
+        background: linear-gradient(90deg, #2f80ed, #56ccf2);
+    }
+
+    .btn-submit {
+        width: 100%;
+        margin-top: 10px;
+        padding: 11px 0;
+        border-radius: 999px;
+        border: none;
+        outline: none;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 500;
+        color: #fff;
+        background: linear-gradient(90deg, #0886cf, #455353);
+        box-shadow: 0 8px 18px rgba(255, 95, 109, 0.35);
+        transition: transform 0.1s, box-shadow 0.1s, filter 0.1s;
+    }
+
+    .btn-submit:hover {
+        filter: brightness(1.05);
+    }
+
+    .btn-submit:active {
+        transform: translateY(1px);
+        box-shadow: 0 4px 10px rgba(255, 95, 109, 0.35);
+    }

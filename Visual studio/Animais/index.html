@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animais Marinhos por Oceano</title>
+  <link rel="stylesheet" href="../Navbar/navbar.css">
+  <link rel="stylesheet" href="home.css">      
+  <link rel="stylesheet" href="animais.css">   
+  <script type="module" src="../Navbar/navbarComponent.js"></script>
+</head>
+<body>
+  <div class="overlay"></div>
+  <app-navbar></app-navbar>
+  <header class="header">
+    <h1>Animais Marinhos por Oceano</h1>
+    <p>Alguns dos principais animais que vivem em cada um dos grandes oceanos do planeta.</p>
+  </header>
+  <main class="animals-layout">
+    <section class="animals-content">
+      <!-- Pacífico -->
+      <section class="ocean-section">
+        <h2>🌊 Oceano Pacífico</h2>
+        <ul class="animal-list">
+          <li class="animal-pill">Baleia-azul</li>
+          <li class="animal-pill">Tubarão-martelo</li>
+          <li class="animal-pill">Polvo-gigante-do-pacífico</li>
+          <li class="animal-pill">Leão-marinho</li>
+          <li class="animal-pill">Peixe-palhaço</li>
+        </ul>
+      </section>
+
+      <!-- Atlântico -->
+      <section class="ocean-section">
+        <h2>🌊 Oceano Atlântico</h2>
+        <ul class="animal-list">
+          <li class="animal-pill">Golfinho-rotador</li>
+          <li class="animal-pill">Tubarão-branco</li>
+          <li class="animal-pill">Tartaruga-de-couro</li>
+          <li class="animal-pill">Bacalhau-do-atlântico</li>
+          <li class="animal-pill">Água-viva-lua</li>
+        </ul>
+      </section>
+
+      <!-- Índico -->
+      <section class="ocean-section">
+        <h2>🌊 Oceano Índico</h2>
+        <ul class="animal-list">
+          <li class="animal-pill">Dugongo</li>
+          <li class="animal-pill">Tubarão-tigre</li>
+          <li class="animal-pill">Peixe-borboleta</li>
+          <li class="animal-pill">Moreia</li>
+          <li class="animal-pill">Caranguejo-eremita</li>
+        </ul>
+      </section>
+
+      <!-- Ártico -->
+      <section class="ocean-section">
+        <h2>🌊 Oceano Ártico</h2>
+        <ul class="animal-list">
+          <li class="animal-pill">Morsa</li>
+          <li class="animal-pill">Foca-anelada</li>
+          <li class="animal-pill">Narval</li>
+          <li class="animal-pill">Beluga</li>
+          <li class="animal-pill">Bacalhau-do-ártico</li>
+        </ul>
+      </section>
+
+      <!-- Antártico -->
+      <section class="ocean-section">
+        <h2>🌊 Oceano Antártico (Austral)</h2>
+        <ul class="animal-list">
+          <li class="animal-pill">Pinguim-imperador</li>
+          <li class="animal-pill">Foca-leopardo</li>
+          <li class="animal-pill">Krill antártico</li>
+          <li class="animal-pill">Baleia-minke</li>
+          <li class="animal-pill">Lula colossal</li>
+        </ul>
+      </section>
+    </section>
+    <aside class="animal-detail">
+      <div class="animal-detail-inner">
+        <div class="animal-image-wrapper">
+          <img id="animal-image" src="../Imagens/animais/peixes.jpg" alt="Selecione um animal">
+        </div>
+        <div class="animal-text">
+          <h2 id="animal-name">Selecione um animal</h2>
+          <p id="animal-ocean" class="animal-ocean"></p>
+          <p id="animal-description" class="animal-description">
+            Clique em um dos animais da lista ao lado para ver mais informações aqui.
+          </p>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <footer class="footer">
+    <p>Proteja os oceanos — eles são a base da vida na Terra.</p>
+  </footer>
+  <script src="animais.js"></script>
+</body>
+</html>

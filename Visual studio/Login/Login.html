@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tela de Login</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Login.css" />
+    <link rel="stylesheet" href="../Login/Login.css" />
+    <link rel="stylesheet" href="../Navbar/navbar.css" />
+    <script type="module" src="../Navbar/navbarComponent.js"></script>
+  </head>
+
+  <body>
+    <app-navbar></app-navbar>
+
+    <div class="card">
+      <h1>Entrar</h1>
+
+      <form>
+        <!-- Email -->
+        <div class="input-group">
+          <label>Email</label>
+          <div class="input-wrapper">
+            <span class="icon">✉️</span>
+            <input type="email" placeholder="email@exemplo.com" required />
+          </div>
+        </div>
+
+        <!-- Senha -->
+        <div class="input-group">
+          <label>Senha</label>
+            <div class="input-wrapper">
+            <span class="icon">🔒</span>
+            <input type="password" placeholder="••••••••" required />
+          </div>
+        </div>
+
+        <button type="submit" class="btn-submit">Login</button>
+      </form>
+    </div>
+  </body>
+</html>

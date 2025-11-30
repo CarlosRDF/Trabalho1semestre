@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tela de Cadastro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Form.css" />
+  <link rel="stylesheet" href="../Navbar/navbar.css">
+  <script type="module" src="../Navbar/navbarComponent.js"></script>
+
+</head>
+<body>
+  <app-navbar></app-navbar>
+  <div class="card">
+    <h1>Cadastrar</h1>
+
+    <form>
+      <!-- Nome -->
+      <div class="input-group">
+        <label>Nome</label>
+        <div class="input-wrapper">
+          <span class="icon">👤</span>
+          <input type="text" placeholder="Digite seu nome">
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="input-group">
+        <label>Email</label>
+        <div class="input-wrapper">
+          <span class="icon">✉️</span>
+          <input type="email" placeholder="email@exemplo.com">
+        </div>
+      </div>
+
+      <!-- Senha -->
+        <div class="input-group">
+        <label>Senha</label>
+        <div class="input-wrapper">
+            <span class="icon">🔒</span>
+            <input type="password" placeholder="••••••••">
+        </div>
+        <div class="password-strength">
+            <div class="fill"></div>
+        </div>
+      </div>
+
+      <button type="submit" class="btn-submit">Cadastrar</button>
+    </form>
+  </div>
+
+</body>
+</html>

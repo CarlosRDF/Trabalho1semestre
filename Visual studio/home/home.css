@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* fundo com a imagem que você mandou */
+    background-image: url("../Imagens/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.navbar-frame {
+    width: 100%;
+    height: 120px; /* ou o tamanho que sua navbar tiver */
+    border: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: transparent;     /* ← ESSENCIAL */
+    z-index: 9999;
+}
+
+/* camada escura por cima da imagem pra melhorar a leitura */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 40, 80, 0.55);
+    z-index: 0;
+}
+
+header,
+main,
+footer {
+    position: relative;
+    z-index: 1;
+}
+
+/* topo */
+.header {
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.header h1 {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* conteúdo central */
+.content {
+    max-width: 900px;
+    width: 100%;
+    margin: 20px auto 40px;
+    padding: 0 20px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.ocean-card {
+    background: rgba(0, 0, 30, 0.55);
+    border-radius: 10px;
+    padding: 16px 18px;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.ocean-card h2 {
+    font-size: 1.3rem;
+    margin-bottom: 6px;
+}
+
+.ocean-card p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* rodapé */
+.footer {
+    text-align: center;
+    padding: 12px 20px 18px;
+    font-size: 0.9rem;
+    background: rgba(0, 15, 40, 0.7);
+    margin-top: auto;
+}
+
+/* responsivo */
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 1.8rem;
+    }
+
+    .ocean-card h2 {
+        font-size: 1.15rem;
+    }
+
+    .ocean-card p {
+        font-size: 0.9rem;
+    }
+}
