@@ -85,7 +85,7 @@ Trabalho1semestre/
 └── banco/             
 ```
 ---
-Configuração do Banco de Dados (MySQL)
+## Configuração do Banco de Dados (MySQL)
 Para criar o banco:
 ---
 
@@ -104,30 +104,31 @@ CREATE TABLE usuarios (
 );
 
 ---
-⚠️ Certifique-se de atualizar o arquivo login.php (e o cadastro, se houver) com o nome correto do banco:
----
+## ⚠️ Certifique-se de atualizar o arquivo login.php (e o cadastro, se houver) com o nome correto do banco:
+
 
 $conn = new mysqli("localhost", "root", "", "my_database");
 
 ---
-Como Rodar o Projeto no XAMPP?
----
+
+## Como Rodar o Projeto no XAMPP?
+
 Instale o XAMPP.
 
 Copie/clo­ne o repositório dentro da pasta do XAMPP 
 C:/xampp/htdocs/Trabalho1semestre
 
 ---
-Abra o painel do XAMPP e inicie:
----
+## Abra o painel do XAMPP e inicie:
+
 
 Apache
 
 MySQL
 
 ---
-No navegador, acesse:
----
+## No navegador, acesse:
+
 
 http://localhost/Trabalho1semestre/home/index.php
 
@@ -135,8 +136,8 @@ Para gerenciar o banco, acesse:
 http://localhost/phpmyadmin
 
 ---
-Fluxo de Login:
----
+## Fluxo de Login:
+
 Usuário abre Login.html
 
 Insere email e senha
@@ -146,8 +147,8 @@ Dados são enviados a login.php
 PHP verifica credenciais no MySQL
 
 ---
-Se estiver tudo correto:
----
+## Se estiver tudo correto:
+
 cria $_SESSION['user_id']
 
 redireciona para home/index.php
